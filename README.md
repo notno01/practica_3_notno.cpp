@@ -1,4 +1,4 @@
-# practica_3_notno.cpp
+# Practica 3 - FUNDAMENTOS DE LA PROGRAMACIÓN
 **Practica 3**
 
 
